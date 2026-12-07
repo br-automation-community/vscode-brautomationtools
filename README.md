@@ -1,5 +1,7 @@
 # B&R Automation Tools
 
+**!! This extension is not maintained anymore !!** Since Automation Studio 6, B&R provides AS Code, and since Automation Studio 6.9, B&R provides official VS Code extensions for Automation Studio projects.
+
 B&R Automation Tools is an extension for [_Visual Studio Code_](https://code.visualstudio.com) to program and build B&R Automation Studio projects.
 
 The B&R Automation Tools extension is NOT a product of [_B&R Industrial Automation GmbH_](https://www.br-automation.com), it is a privately written and inofficial experiment. Therefore B&R Industrial Automation GmbH does not offer any support for this extension.
